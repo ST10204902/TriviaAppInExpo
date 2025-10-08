@@ -1,0 +1,52 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: '#fff' },
+  center: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 20,
+  },
+  headerRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingHorizontal: 16,
+    paddingTop: 12,
+  },
+  progress: { fontSize: 16, fontWeight: '600' },
+  content: { flex: 1, paddingHorizontal: 16, justifyContent: 'center' },
+  question: { fontSize: 20, fontWeight: '700', marginBottom: 16 },
+  options: { gap: 12 },
+  option: {
+    borderWidth: 1,
+    borderColor: '#ccc',
+    borderRadius: 12,
+    paddingVertical: 14,
+    paddingHorizontal: 12,
+    minHeight: 50,
+    justifyContent: 'center',
+  },
+  optionSelected: { borderColor: '#2e7d32', backgroundColor: '#e8f5e9' },
+  optionText: { fontSize: 16 },
+  footer: { padding: 16 },
+  title: { fontSize: 28, fontWeight: '800', marginBottom: 8 },
+  subtitle: { fontSize: 16, color: '#555', marginBottom: 20 },
+  score: { fontSize: 22, fontWeight: '700', marginVertical: 8 },
+  button: {
+    backgroundColor: '#1976d2',
+    paddingVertical: 14,
+    paddingHorizontal: 24,
+    borderRadius: 12,
+    minWidth: 160,
+    alignItems: 'center',
+    marginTop: 8,
+  },
+  buttonDisabled: { opacity: 0.6 },
+  buttonText: { color: '#fff', fontSize: 16, fontWeight: '700' },
+  secondaryButton: { backgroundColor: '#e3f2fd' },
+  secondaryButtonText: { color: '#1976d2', fontSize: 16, fontWeight: '700' },
+  error: { color: '#c62828', marginBottom: 12 },
+});
+
